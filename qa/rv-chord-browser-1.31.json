@@ -1,0 +1,102 @@
+{
+  "web": [
+    {
+      "phase": 0.335,
+      "avOpening": 0,
+      "expectedRoutingWeight": 0,
+      "renderedRoutingWeight": 0
+    },
+    {
+      "phase": 0.118,
+      "avOpening": 0.8960000000000078,
+      "expectedRoutingWeight": 1,
+      "renderedRoutingWeight": 1
+    },
+    {
+      "phase": 0.12,
+      "avOpening": 0.7407407407407316,
+      "expectedRoutingWeight": 0.4307540136157426,
+      "renderedRoutingWeight": 0.4307540136157426
+    },
+    {
+      "phase": 0.566,
+      "avOpening": 0.7045119999999916,
+      "expectedRoutingWeight": 0.1823704664135179,
+      "renderedRoutingWeight": 0.1823704664135179
+    },
+    {
+      "phase": 0.78,
+      "avOpening": 1,
+      "expectedRoutingWeight": 1,
+      "renderedRoutingWeight": 1
+    },
+    {
+      "phase": 0.552,
+      "avOpening": 0.018176000000000154,
+      "expectedRoutingWeight": 0,
+      "renderedRoutingWeight": 0
+    },
+    {
+      "phase": 0.119,
+      "avOpening": 0.8245925925925934,
+      "expectedRoutingWeight": 0.9556851249301456,
+      "renderedRoutingWeight": 0.9556851249301456
+    },
+    {
+      "phase": 0,
+      "avOpening": 1,
+      "expectedRoutingWeight": 1,
+      "renderedRoutingWeight": 1
+    }
+  ],
+  "offline": [
+    {
+      "phase": 0.335,
+      "avOpening": 0,
+      "expectedRoutingWeight": 0,
+      "renderedRoutingWeight": 0
+    },
+    {
+      "phase": 0.118,
+      "avOpening": 0.8960000000000078,
+      "expectedRoutingWeight": 1,
+      "renderedRoutingWeight": 1
+    },
+    {
+      "phase": 0.12,
+      "avOpening": 0.7407407407407316,
+      "expectedRoutingWeight": 0.4307540136157426,
+      "renderedRoutingWeight": 0.4307540136157426
+    },
+    {
+      "phase": 0.566,
+      "avOpening": 0.7045119999999916,
+      "expectedRoutingWeight": 0.1823704664135179,
+      "renderedRoutingWeight": 0.1823704664135179
+    },
+    {
+      "phase": 0.78,
+      "avOpening": 1,
+      "expectedRoutingWeight": 1,
+      "renderedRoutingWeight": 1
+    },
+    {
+      "phase": 0.552,
+      "avOpening": 0.018176000000000154,
+      "expectedRoutingWeight": 0,
+      "renderedRoutingWeight": 0
+    },
+    {
+      "phase": 0.119,
+      "avOpening": 0.8245925925925934,
+      "expectedRoutingWeight": 0.9556851249301456,
+      "renderedRoutingWeight": 0.9556851249301456
+    },
+    {
+      "phase": 0,
+      "avOpening": 1,
+      "expectedRoutingWeight": 1,
+      "renderedRoutingWeight": 1
+    }
+  ]
+}

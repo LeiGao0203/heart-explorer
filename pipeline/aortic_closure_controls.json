@@ -1,0 +1,38 @@
+{
+  "parent": "1.33-anatomy",
+  "baseGlbSha256": "cc5d3b72c9dbf60ad782e79b97e73ec2354c6688d0cb1ae10a8df606baa3520b",
+  "pairOrder": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "pairBands": [
+    [
+      1.28,
+      4.82,
+      -1.0
+    ],
+    [
+      0.92,
+      -0.47,
+      -1.0
+    ],
+    [
+      0.54,
+      5.48,
+      -1.0
+    ]
+  ],
+  "units": "mm; each band specifies axial slide, center height, and height direction",
+  "peripheralMedialShiftMm": 0.112,
+  "correctionEndsAtOpening": 0.01
+}

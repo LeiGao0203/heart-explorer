@@ -1,0 +1,392 @@
+{
+  "version": "1.29-anatomy",
+  "glbSha256": "d1438c89428a0dbf6251052e98192419750f5f32b9c3c3a91495752131a4a279",
+  "structures": 45,
+  "meshes": 67,
+  "zeroAreaTrianglesInBasePose": 0,
+  "method": {
+    "inputs": "Exported GLB positions, indices and position morph targets in common coordinates. Weights from src/cycle.js cycleState and channelWeights. No separation offset.",
+    "triangleCrossings": "pipeline/repair_av_join.py intersection_spans, Blender 4.4.3 BVH. Noncoplanar intersection segment longer than 0.01 mm, excluding shared vertices within 0.0001 mm. Segment length is not penetration depth.",
+    "valvePhases": "0 to 0.99 in increments of 0.01, plus 0.118, 0.335, 0.445, 0.557, 0.566. Normalized phase 1 is identical to 0 and omitted.",
+    "chordMiddle": "Test ring 4 through ring 10 of BOTH tubes (rings indexed 0–14) at listed phases. Chord numbers are zero-based."
+  },
+  "distinctValvePhases": 105,
+  "sampledSemilunarClosedPhases": 77,
+  "valves": {
+    "aortic_valve": {
+      "phasesWithCrossing": 77,
+      "maxSingleTriangleIntersection": {
+        "phase": 0.47,
+        "w": 0,
+        "nodes": [
+          "heart.aortic_valve__0",
+          "heart.aortic_valve__2"
+        ],
+        "pairs": 38,
+        "maxSpan": 5.373329813544515
+      },
+      "phasesWithCrossingAndPositiveOpening": 0
+    },
+    "pulmonary_valve": {
+      "phasesWithCrossing": 77,
+      "maxSingleTriangleIntersection": {
+        "phase": 0.58,
+        "w": 0,
+        "nodes": [
+          "heart.pulmonary_valve__0",
+          "heart.pulmonary_valve__1"
+        ],
+        "pairs": 74,
+        "maxSpan": 6.307861899620598
+      },
+      "phasesWithCrossingAndPositiveOpening": 0
+    },
+    "mitral": {
+      "phasesWithCrossing": 0,
+      "maxSingleTriangleIntersection": null,
+      "phasesWithCrossingAndPositiveOpening": 0
+    },
+    "tricuspid": {
+      "phasesWithCrossing": 0,
+      "maxSingleTriangleIntersection": null,
+      "phasesWithCrossingAndPositiveOpening": 0
+    }
+  },
+  "chordMiddle": [
+    {
+      "side": "lv",
+      "phase": 0,
+      "intersectingChordPairs": 7,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            49,
+            57
+          ],
+          "trianglePairs": 41,
+          "maxSpanMm": 1.68211
+        },
+        {
+          "chords": [
+            6,
+            27
+          ],
+          "trianglePairs": 27,
+          "maxSpanMm": 1.4491
+        },
+        {
+          "chords": [
+            20,
+            28
+          ],
+          "trianglePairs": 10,
+          "maxSpanMm": 0.41268
+        }
+      ]
+    },
+    {
+      "side": "rv",
+      "phase": 0,
+      "intersectingChordPairs": 6,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            48,
+            61
+          ],
+          "trianglePairs": 50,
+          "maxSpanMm": 1.2058
+        },
+        {
+          "chords": [
+            56,
+            62
+          ],
+          "trianglePairs": 41,
+          "maxSpanMm": 1.23656
+        },
+        {
+          "chords": [
+            5,
+            17
+          ],
+          "trianglePairs": 29,
+          "maxSpanMm": 0.78583
+        }
+      ]
+    },
+    {
+      "side": "lv",
+      "phase": 0.335,
+      "intersectingChordPairs": 33,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            2,
+            51
+          ],
+          "trianglePairs": 82,
+          "maxSpanMm": 2.08066
+        },
+        {
+          "chords": [
+            25,
+            30
+          ],
+          "trianglePairs": 79,
+          "maxSpanMm": 1.8377
+        },
+        {
+          "chords": [
+            17,
+            36
+          ],
+          "trianglePairs": 57,
+          "maxSpanMm": 1.4364
+        }
+      ]
+    },
+    {
+      "side": "rv",
+      "phase": 0.335,
+      "intersectingChordPairs": 0,
+      "topPairsByTriangleCount": []
+    },
+    {
+      "side": "lv",
+      "phase": 0.566,
+      "intersectingChordPairs": 5,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            20,
+            28
+          ],
+          "trianglePairs": 16,
+          "maxSpanMm": 0.82787
+        },
+        {
+          "chords": [
+            0,
+            1
+          ],
+          "trianglePairs": 8,
+          "maxSpanMm": 0.79773
+        },
+        {
+          "chords": [
+            3,
+            4
+          ],
+          "trianglePairs": 8,
+          "maxSpanMm": 0.26985
+        }
+      ]
+    },
+    {
+      "side": "rv",
+      "phase": 0.566,
+      "intersectingChordPairs": 7,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            12,
+            18
+          ],
+          "trianglePairs": 52,
+          "maxSpanMm": 0.61803
+        },
+        {
+          "chords": [
+            59,
+            60
+          ],
+          "trianglePairs": 26,
+          "maxSpanMm": 0.78887
+        },
+        {
+          "chords": [
+            55,
+            62
+          ],
+          "trianglePairs": 25,
+          "maxSpanMm": 1.16669
+        }
+      ]
+    },
+    {
+      "side": "lv",
+      "phase": 0.78,
+      "intersectingChordPairs": 7,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            49,
+            57
+          ],
+          "trianglePairs": 43,
+          "maxSpanMm": 1.64588
+        },
+        {
+          "chords": [
+            6,
+            27
+          ],
+          "trianglePairs": 26,
+          "maxSpanMm": 1.32523
+        },
+        {
+          "chords": [
+            20,
+            28
+          ],
+          "trianglePairs": 10,
+          "maxSpanMm": 0.46914
+        }
+      ]
+    },
+    {
+      "side": "rv",
+      "phase": 0.78,
+      "intersectingChordPairs": 6,
+      "topPairsByTriangleCount": [
+        {
+          "chords": [
+            48,
+            61
+          ],
+          "trianglePairs": 51,
+          "maxSpanMm": 1.29069
+        },
+        {
+          "chords": [
+            56,
+            62
+          ],
+          "trianglePairs": 41,
+          "maxSpanMm": 1.34858
+        },
+        {
+          "chords": [
+            5,
+            17
+          ],
+          "trianglePairs": 31,
+          "maxSpanMm": 0.7791
+        }
+      ]
+    }
+  ],
+  "rightChordDuplicates": {
+    "phase": 0.335,
+    "tubes": 63,
+    "distinctSurfaces": 43,
+    "criterion": "All 120 vertex coordinates and all tube-local triangle indices identical.",
+    "groups": [
+      [
+        0,
+        60
+      ],
+      [
+        1,
+        59
+      ],
+      [
+        3,
+        57
+      ],
+      [
+        4,
+        56
+      ],
+      [
+        6,
+        54
+      ],
+      [
+        7,
+        53
+      ],
+      [
+        8,
+        27,
+        52
+      ],
+      [
+        9,
+        26
+      ],
+      [
+        10,
+        25
+      ],
+      [
+        12,
+        23
+      ],
+      [
+        13,
+        22
+      ],
+      [
+        15,
+        20
+      ],
+      [
+        16,
+        19
+      ],
+      [
+        28,
+        51
+      ],
+      [
+        29,
+        50
+      ],
+      [
+        31,
+        48
+      ],
+      [
+        32,
+        47
+      ],
+      [
+        34,
+        45
+      ],
+      [
+        35,
+        44
+      ]
+    ]
+  },
+  "coronarySinusToRightAtrium": {
+    "pose": "base",
+    "sharedRootVerticesFromManifest": 0,
+    "centerToNearestAtrialSurfaceMm": 2.1270622964948416,
+    "rimToNearestAtrialSurfaceRangeMm": [
+      0.0466557357867714,
+      4.626575391739607
+    ]
+  },
+  "valveTextConflicts": [
+    {
+      "phase": 0.202,
+      "stage": "心室射血",
+      "valves": "主动脉瓣和肺动脉瓣",
+      "openingWeight": 0.018176,
+      "stageNoteState": "开放",
+      "badgeState": "关闭"
+    },
+    {
+      "phase": 0.552,
+      "stage": "心室充盈",
+      "valves": "二尖瓣和三尖瓣",
+      "openingWeight": 0.018176,
+      "stageNoteState": "开放",
+      "badgeState": "关闭"
+    }
+  ]
+}

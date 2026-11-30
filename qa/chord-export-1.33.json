@@ -1,0 +1,116 @@
+{
+  "edits": [
+    {
+      "side": "rv",
+      "tube": 18,
+      "neighbour": 12,
+      "ringOffsetsGltfMm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.09946169905214623,
+          0.20384019728003713,
+          -0.046418733670767834
+        ],
+        [
+          0.2688291530344736,
+          0.5494500285969092,
+          -0.13524761031731078
+        ],
+        [
+          0.33362024280447716,
+          0.6735677816796817,
+          -0.18025274593927587
+        ],
+        [
+          0.331815366281645,
+          0.6577072585704338,
+          -0.19285863822105825
+        ],
+        [
+          0.3318621075291156,
+          0.6446076078298322,
+          -0.2087372414003688
+        ],
+        [
+          0.3329982412696103,
+          0.6356314971997645,
+          -0.2286046610028023
+        ],
+        [
+          0.33443091013668474,
+          0.6319284872183406,
+          -0.25295346018625475
+        ],
+        [
+          0.08384911179987486,
+          0.15860031315676498,
+          -0.07051565532152355
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "release": {
+    "assetVersion": "1.33-anatomy",
+    "changedNodes": [
+      "heart.chordae_rv__0"
+    ],
+    "unchangedNodes": 66,
+    "sameRouteCoordinatesAndTargets": true,
+    "identicalVascularDomainNodes": [
+      "heart.aorta__0",
+      "heart.aorta__1",
+      "heart.aorta__2",
+      "heart.aorta__3",
+      "heart.aorta__4",
+      "heart.aorta__5",
+      "heart.ivc__0",
+      "heart.lpa__0",
+      "heart.pulmonary_trunk__0",
+      "heart.pulmonary_trunk__1",
+      "heart.pv_left__0",
+      "heart.pv_left__1",
+      "heart.pv_right__0",
+      "heart.pv_right__1",
+      "heart.rpa__0",
+      "heart.svc__0"
+    ],
+    "sourceHashes": {
+      "public/assets/heart.glb": "cc5d3b72c9dbf60ad782e79b97e73ec2354c6688d0cb1ae10a8df606baa3520b",
+      "public/assets/heart.asset.json": "93aa29d526b00bbe8836ac8ca55c5ff1d4cb655ad7b9e0e31f2ba39ec385ad2d"
+    }
+  }
+}

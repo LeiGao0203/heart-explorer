@@ -1,0 +1,1295 @@
+{
+  "blendSha256": "69e443da69c7404dd1fcca771b19d5406d0e092899544d03e5bda5ddf448439b",
+  "phaseSamples": [
+    0.0,
+    0.005,
+    0.01,
+    0.0125,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.037500000000000006,
+    0.04,
+    0.045,
+    0.05,
+    0.055,
+    0.06,
+    0.0625,
+    0.065,
+    0.07,
+    0.07500000000000001,
+    0.08,
+    0.085,
+    0.08750000000000001,
+    0.09,
+    0.095,
+    0.1,
+    0.105,
+    0.11,
+    0.1125,
+    0.115,
+    0.11525,
+    0.1155,
+    0.11575,
+    0.116,
+    0.11625,
+    0.1165,
+    0.11675,
+    0.117,
+    0.11725,
+    0.1175,
+    0.11775,
+    0.118,
+    0.11825,
+    0.1185,
+    0.11875,
+    0.119,
+    0.11925,
+    0.1195,
+    0.11975,
+    0.12,
+    0.12025,
+    0.1205,
+    0.12075,
+    0.121,
+    0.12125,
+    0.1215,
+    0.12175,
+    0.122,
+    0.12225,
+    0.1225,
+    0.12275,
+    0.123,
+    0.12325,
+    0.1235,
+    0.12375,
+    0.124,
+    0.12425,
+    0.1245,
+    0.12475,
+    0.125,
+    0.12525,
+    0.1255,
+    0.12575,
+    0.126,
+    0.12625,
+    0.1265,
+    0.12675,
+    0.127,
+    0.12725,
+    0.1275,
+    0.12775,
+    0.128,
+    0.12825,
+    0.1285,
+    0.12875,
+    0.129,
+    0.12925,
+    0.1295,
+    0.12975,
+    0.13,
+    0.135,
+    0.1375,
+    0.14,
+    0.145,
+    0.15000000000000002,
+    0.155,
+    0.16,
+    0.1625,
+    0.165,
+    0.17,
+    0.17500000000000002,
+    0.18,
+    0.185,
+    0.1875,
+    0.19,
+    0.195,
+    0.2,
+    0.205,
+    0.21,
+    0.21250000000000002,
+    0.215,
+    0.22,
+    0.225,
+    0.23,
+    0.235,
+    0.23750000000000002,
+    0.24,
+    0.245,
+    0.25,
+    0.255,
+    0.26,
+    0.2625,
+    0.265,
+    0.27,
+    0.275,
+    0.28,
+    0.285,
+    0.28750000000000003,
+    0.29,
+    0.295,
+    0.30000000000000004,
+    0.305,
+    0.31,
+    0.3125,
+    0.315,
+    0.32,
+    0.325,
+    0.33,
+    0.335,
+    0.3375,
+    0.34,
+    0.345,
+    0.35000000000000003,
+    0.355,
+    0.36,
+    0.36250000000000004,
+    0.365,
+    0.37,
+    0.375,
+    0.38,
+    0.385,
+    0.3875,
+    0.39,
+    0.395,
+    0.4,
+    0.405,
+    0.41,
+    0.41250000000000003,
+    0.415,
+    0.42,
+    0.42500000000000004,
+    0.43,
+    0.435,
+    0.4375,
+    0.44,
+    0.445,
+    0.45,
+    0.455,
+    0.46,
+    0.4625,
+    0.465,
+    0.47,
+    0.47500000000000003,
+    0.48,
+    0.485,
+    0.48750000000000004,
+    0.49,
+    0.495,
+    0.5,
+    0.505,
+    0.51,
+    0.5125000000000001,
+    0.515,
+    0.52,
+    0.525,
+    0.53,
+    0.535,
+    0.5375,
+    0.54,
+    0.545,
+    0.55,
+    0.55025,
+    0.5505,
+    0.55075,
+    0.551,
+    0.55125,
+    0.5515,
+    0.55175,
+    0.552,
+    0.55225,
+    0.5525,
+    0.55275,
+    0.553,
+    0.55325,
+    0.5535,
+    0.55375,
+    0.554,
+    0.55425,
+    0.5545,
+    0.55475,
+    0.555,
+    0.55525,
+    0.5555,
+    0.55575,
+    0.556,
+    0.55625,
+    0.5565,
+    0.55675,
+    0.557,
+    0.55725,
+    0.5575,
+    0.55775,
+    0.558,
+    0.55825,
+    0.5585,
+    0.55875,
+    0.559,
+    0.55925,
+    0.5595,
+    0.55975,
+    0.56,
+    0.56025,
+    0.5605,
+    0.56075,
+    0.561,
+    0.56125,
+    0.5615,
+    0.56175,
+    0.562,
+    0.56225,
+    0.5625,
+    0.56275,
+    0.563,
+    0.56325,
+    0.5635,
+    0.56375,
+    0.564,
+    0.56425,
+    0.5645,
+    0.56475,
+    0.565,
+    0.56525,
+    0.5655,
+    0.56575,
+    0.566,
+    0.56625,
+    0.5665,
+    0.56675,
+    0.567,
+    0.56725,
+    0.5675,
+    0.56775,
+    0.568,
+    0.56825,
+    0.5685,
+    0.56875,
+    0.569,
+    0.56925,
+    0.5695,
+    0.56975,
+    0.57,
+    0.57025,
+    0.5705,
+    0.57075,
+    0.571,
+    0.57125,
+    0.5715,
+    0.57175,
+    0.572,
+    0.57225,
+    0.5725,
+    0.57275,
+    0.573,
+    0.57325,
+    0.5735,
+    0.57375,
+    0.574,
+    0.57425,
+    0.5745,
+    0.57475,
+    0.5750000000000001,
+    0.58,
+    0.585,
+    0.5875,
+    0.59,
+    0.595,
+    0.6000000000000001,
+    0.605,
+    0.61,
+    0.6125,
+    0.615,
+    0.62,
+    0.625,
+    0.63,
+    0.635,
+    0.6375000000000001,
+    0.64,
+    0.645,
+    0.65,
+    0.655,
+    0.66,
+    0.6625000000000001,
+    0.665,
+    0.67,
+    0.675,
+    0.68,
+    0.685,
+    0.6875,
+    0.69,
+    0.695,
+    0.7000000000000001,
+    0.705,
+    0.71,
+    0.7125,
+    0.715,
+    0.72,
+    0.7250000000000001,
+    0.73,
+    0.735,
+    0.7375,
+    0.74,
+    0.745,
+    0.75,
+    0.755,
+    0.76,
+    0.7625000000000001,
+    0.765,
+    0.77,
+    0.775,
+    0.78,
+    0.785,
+    0.7875000000000001,
+    0.79,
+    0.795,
+    0.8,
+    0.805,
+    0.81,
+    0.8125,
+    0.815,
+    0.82,
+    0.8250000000000001,
+    0.83,
+    0.835,
+    0.8375,
+    0.84,
+    0.845,
+    0.8500000000000001,
+    0.855,
+    0.86,
+    0.8625,
+    0.865,
+    0.87,
+    0.875,
+    0.88,
+    0.885,
+    0.8875000000000001,
+    0.89,
+    0.895,
+    0.9,
+    0.905,
+    0.91,
+    0.9125000000000001,
+    0.915,
+    0.92,
+    0.925,
+    0.93,
+    0.935,
+    0.9375,
+    0.94,
+    0.945,
+    0.9500000000000001,
+    0.955,
+    0.96,
+    0.9625,
+    0.965,
+    0.97,
+    0.9750000000000001,
+    0.98,
+    0.985,
+    0.9875,
+    0.99,
+    0.995,
+    1.0
+  ],
+  "indexBase": 0,
+  "results": {
+    "lv": {
+      "object": "heart.chordae_lv__0",
+      "tubeCount": 64,
+      "hits": [],
+      "trianglePairs": 0
+    },
+    "rv": {
+      "object": "heart.chordae_rv__0",
+      "tubeCount": 63,
+      "hits": [
+        {
+          "sample": 37,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 2,
+          "maxSpanMm": 0.14023061792021785
+        },
+        {
+          "sample": 37,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 2,
+          "maxSpanMm": 0.13203367214991155
+        },
+        {
+          "sample": 38,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 5,
+          "maxSpanMm": 0.16040827317149473
+        },
+        {
+          "sample": 38,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 6,
+          "maxSpanMm": 0.11859706428494451
+        },
+        {
+          "sample": 39,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 7,
+          "maxSpanMm": 0.16540899227946904
+        },
+        {
+          "sample": 39,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 12,
+          "maxSpanMm": 0.20447798135415504
+        },
+        {
+          "sample": 40,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 11,
+          "maxSpanMm": 0.21187197655319379
+        },
+        {
+          "sample": 40,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 17,
+          "maxSpanMm": 0.21717428063753316
+        },
+        {
+          "sample": 41,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 14,
+          "maxSpanMm": 0.26904078012943455
+        },
+        {
+          "sample": 41,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 19,
+          "maxSpanMm": 0.21700726694893535
+        },
+        {
+          "sample": 41,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 5,
+          "maxSpanMm": 0.1011149742726904
+        },
+        {
+          "sample": 42,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 21,
+          "maxSpanMm": 0.37524495397255636
+        },
+        {
+          "sample": 42,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 36,
+          "maxSpanMm": 0.209572020280027
+        },
+        {
+          "sample": 42,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 7,
+          "maxSpanMm": 0.1592724268519477
+        },
+        {
+          "sample": 43,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 27,
+          "maxSpanMm": 0.35872351930869356
+        },
+        {
+          "sample": 43,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 33,
+          "maxSpanMm": 0.2263545788584856
+        },
+        {
+          "sample": 43,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 11,
+          "maxSpanMm": 0.1432472378168388
+        },
+        {
+          "sample": 44,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 59,
+          "maxSpanMm": 0.37209440467243077
+        },
+        {
+          "sample": 44,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 38,
+          "maxSpanMm": 0.21394456567779963
+        },
+        {
+          "sample": 44,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 17,
+          "maxSpanMm": 0.25367559929584044
+        },
+        {
+          "sample": 45,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 52,
+          "maxSpanMm": 0.3856727707055789
+        },
+        {
+          "sample": 45,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 39,
+          "maxSpanMm": 0.20787168749316826
+        },
+        {
+          "sample": 45,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 25,
+          "maxSpanMm": 0.2427594349447206
+        },
+        {
+          "sample": 46,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 59,
+          "maxSpanMm": 0.39088604999418747
+        },
+        {
+          "sample": 46,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 39,
+          "maxSpanMm": 0.2145721925896225
+        },
+        {
+          "sample": 46,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 32,
+          "maxSpanMm": 0.2617903129151383
+        },
+        {
+          "sample": 47,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 63,
+          "maxSpanMm": 0.3966486852823623
+        },
+        {
+          "sample": 47,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 33,
+          "maxSpanMm": 0.21339665248674122
+        },
+        {
+          "sample": 47,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 53,
+          "maxSpanMm": 0.2943298477964585
+        },
+        {
+          "sample": 48,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 43,
+          "maxSpanMm": 0.3721775593910131
+        },
+        {
+          "sample": 48,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 20,
+          "maxSpanMm": 0.20214981204925064
+        },
+        {
+          "sample": 48,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 53,
+          "maxSpanMm": 0.33324997258998384
+        },
+        {
+          "sample": 49,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 28,
+          "maxSpanMm": 0.25065644502546236
+        },
+        {
+          "sample": 49,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 18,
+          "maxSpanMm": 0.1401550108715042
+        },
+        {
+          "sample": 49,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 56,
+          "maxSpanMm": 0.374365521872782
+        },
+        {
+          "sample": 50,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 20,
+          "maxSpanMm": 0.2515419755996177
+        },
+        {
+          "sample": 50,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 13,
+          "maxSpanMm": 0.21293401473145165
+        },
+        {
+          "sample": 50,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 59,
+          "maxSpanMm": 0.3695809742505547
+        },
+        {
+          "sample": 51,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 17,
+          "maxSpanMm": 0.26050711209320604
+        },
+        {
+          "sample": 51,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 12,
+          "maxSpanMm": 0.1551821784945923
+        },
+        {
+          "sample": 51,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 43,
+          "maxSpanMm": 0.2672022353335658
+        },
+        {
+          "sample": 52,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 14,
+          "maxSpanMm": 0.2567054693794185
+        },
+        {
+          "sample": 52,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 9,
+          "maxSpanMm": 0.09971195892760391
+        },
+        {
+          "sample": 52,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 31,
+          "maxSpanMm": 0.4092514572959146
+        },
+        {
+          "sample": 53,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 11,
+          "maxSpanMm": 0.2413152682033459
+        },
+        {
+          "sample": 53,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 6,
+          "maxSpanMm": 0.06532916260631799
+        },
+        {
+          "sample": 53,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 19,
+          "maxSpanMm": 0.34155996102088126
+        },
+        {
+          "sample": 54,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 11,
+          "maxSpanMm": 0.17007757838257254
+        },
+        {
+          "sample": 54,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 16,
+          "maxSpanMm": 0.24381785037849493
+        },
+        {
+          "sample": 55,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 9,
+          "maxSpanMm": 0.199990163699721
+        },
+        {
+          "sample": 55,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 13,
+          "maxSpanMm": 0.3037060105060473
+        },
+        {
+          "sample": 56,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.19734018612149737
+        },
+        {
+          "sample": 56,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 11,
+          "maxSpanMm": 0.3510053852012885
+        },
+        {
+          "sample": 57,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 5,
+          "maxSpanMm": 0.17763421689901904
+        },
+        {
+          "sample": 57,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 8,
+          "maxSpanMm": 0.24829109979050817
+        },
+        {
+          "sample": 58,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 3,
+          "maxSpanMm": 0.08585161373128646
+        },
+        {
+          "sample": 58,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 9,
+          "maxSpanMm": 0.2961269097175252
+        },
+        {
+          "sample": 59,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 7,
+          "maxSpanMm": 0.20927924550100263
+        },
+        {
+          "sample": 60,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 7,
+          "maxSpanMm": 0.15727600030429054
+        },
+        {
+          "sample": 61,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 4,
+          "maxSpanMm": 0.11910038818604948
+        },
+        {
+          "sample": 62,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 2,
+          "maxSpanMm": 0.07498101318170323
+        },
+        {
+          "sample": 241,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 3,
+          "maxSpanMm": 0.10349373596095726
+        },
+        {
+          "sample": 242,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 3,
+          "maxSpanMm": 0.10818135362468066
+        },
+        {
+          "sample": 243,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 4,
+          "maxSpanMm": 0.11358607869202494
+        },
+        {
+          "sample": 244,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 5,
+          "maxSpanMm": 0.12080622835626831
+        },
+        {
+          "sample": 245,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 6,
+          "maxSpanMm": 0.12489057931204808
+        },
+        {
+          "sample": 246,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 7,
+          "maxSpanMm": 0.1350393903742246
+        },
+        {
+          "sample": 247,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 3,
+          "maxSpanMm": 0.039767544808829366
+        },
+        {
+          "sample": 247,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 9,
+          "maxSpanMm": 0.20716394641949065
+        },
+        {
+          "sample": 248,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 5,
+          "maxSpanMm": 0.09083633724970423
+        },
+        {
+          "sample": 248,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 10,
+          "maxSpanMm": 0.20627526185500036
+        },
+        {
+          "sample": 249,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 5,
+          "maxSpanMm": 0.09470321861479224
+        },
+        {
+          "sample": 249,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 11,
+          "maxSpanMm": 0.1761974891554956
+        },
+        {
+          "sample": 250,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 7,
+          "maxSpanMm": 0.12751282186024493
+        },
+        {
+          "sample": 250,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 15,
+          "maxSpanMm": 0.2857461760486591
+        },
+        {
+          "sample": 251,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 7,
+          "maxSpanMm": 0.1866223431542711
+        },
+        {
+          "sample": 251,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 15,
+          "maxSpanMm": 0.2602909110771718
+        },
+        {
+          "sample": 252,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 9,
+          "maxSpanMm": 0.1550128459763275
+        },
+        {
+          "sample": 252,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 15,
+          "maxSpanMm": 0.19184703202821643
+        },
+        {
+          "sample": 253,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 9,
+          "maxSpanMm": 0.1346210710168185
+        },
+        {
+          "sample": 253,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 19,
+          "maxSpanMm": 0.31770663492015483
+        },
+        {
+          "sample": 254,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 11,
+          "maxSpanMm": 0.159086434948957
+        },
+        {
+          "sample": 254,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 27,
+          "maxSpanMm": 0.2691286763610879
+        },
+        {
+          "sample": 255,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 15,
+          "maxSpanMm": 0.16225900447061903
+        },
+        {
+          "sample": 255,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 31,
+          "maxSpanMm": 0.23500571517534252
+        },
+        {
+          "sample": 256,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 14,
+          "maxSpanMm": 0.313895610965422
+        },
+        {
+          "sample": 256,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 35,
+          "maxSpanMm": 0.2836980175351021
+        },
+        {
+          "sample": 257,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 19,
+          "maxSpanMm": 0.22251649523027697
+        },
+        {
+          "sample": 257,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 39,
+          "maxSpanMm": 0.24918046537945326
+        },
+        {
+          "sample": 258,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 22,
+          "maxSpanMm": 0.241913136960426
+        },
+        {
+          "sample": 258,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 49,
+          "maxSpanMm": 0.31393440878004125
+        },
+        {
+          "sample": 259,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 34,
+          "maxSpanMm": 0.26891334760405555
+        },
+        {
+          "sample": 259,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 53,
+          "maxSpanMm": 0.29194242520328745
+        },
+        {
+          "sample": 260,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 41,
+          "maxSpanMm": 0.2867153913004616
+        },
+        {
+          "sample": 260,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 54,
+          "maxSpanMm": 0.2251833301587117
+        },
+        {
+          "sample": 261,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 45,
+          "maxSpanMm": 0.3032271713758146
+        },
+        {
+          "sample": 261,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 48,
+          "maxSpanMm": 0.3201657560675754
+        },
+        {
+          "sample": 262,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 45,
+          "maxSpanMm": 0.2918495821034469
+        },
+        {
+          "sample": 262,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 43,
+          "maxSpanMm": 0.1964003188558838
+        },
+        {
+          "sample": 263,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 45,
+          "maxSpanMm": 0.3002826511258647
+        },
+        {
+          "sample": 263,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 35,
+          "maxSpanMm": 0.21990759093632486
+        },
+        {
+          "sample": 264,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 44,
+          "maxSpanMm": 0.2919442031521582
+        },
+        {
+          "sample": 264,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 5,
+          "maxSpanMm": 0.14538939439312645
+        },
+        {
+          "sample": 264,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 34,
+          "maxSpanMm": 0.16769700110649804
+        },
+        {
+          "sample": 265,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 40,
+          "maxSpanMm": 0.24918434984326135
+        },
+        {
+          "sample": 265,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 12,
+          "maxSpanMm": 0.16513278629812697
+        },
+        {
+          "sample": 265,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 26,
+          "maxSpanMm": 0.19138924142890684
+        },
+        {
+          "sample": 266,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 45,
+          "maxSpanMm": 0.24183457748352977
+        },
+        {
+          "sample": 266,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 12,
+          "maxSpanMm": 0.1720427223082099
+        },
+        {
+          "sample": 266,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 6,
+          "maxSpanMm": 0.18894790155570937
+        },
+        {
+          "sample": 267,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 32,
+          "maxSpanMm": 0.22087072599853932
+        },
+        {
+          "sample": 267,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 18,
+          "maxSpanMm": 0.1686183592782712
+        },
+        {
+          "sample": 267,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 4,
+          "maxSpanMm": 0.03302147961719961
+        },
+        {
+          "sample": 268,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 20,
+          "maxSpanMm": 0.22032122937657792
+        },
+        {
+          "sample": 268,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 14,
+          "maxSpanMm": 0.1630045979842764
+        },
+        {
+          "sample": 269,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 19,
+          "maxSpanMm": 0.234940178180891
+        },
+        {
+          "sample": 269,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 14,
+          "maxSpanMm": 0.1589321038523362
+        },
+        {
+          "sample": 270,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 10,
+          "maxSpanMm": 0.250630657993495
+        },
+        {
+          "sample": 270,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 13,
+          "maxSpanMm": 0.14849124928017807
+        },
+        {
+          "sample": 271,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.137536274831936
+        },
+        {
+          "sample": 271,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 11,
+          "maxSpanMm": 0.10246276610364724
+        },
+        {
+          "sample": 272,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 1,
+          "maxSpanMm": 0.0401006222690072
+        },
+        {
+          "sample": 272,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 14,
+          "maxSpanMm": 0.0965040285086337
+        },
+        {
+          "sample": 273,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 10,
+          "maxSpanMm": 0.1558315938245432
+        },
+        {
+          "sample": 274,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 7,
+          "maxSpanMm": 0.13985815841365018
+        },
+        {
+          "sample": 275,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 2,
+          "maxSpanMm": 0.07437082960398761
+        }
+      ],
+      "trianglePairs": 2620
+    }
+  }
+}

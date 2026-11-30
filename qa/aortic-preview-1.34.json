@@ -1,0 +1,12 @@
+{
+  "cuspOffsetErrorsMm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "frames": 1296,
+  "intermediateFrames": 14,
+  "maxPreviewWeightError": 2.8485432235214603e-08,
+  "blendSha256": "1aa635c766747f8d58124ec723fec62394605310e37594e0c4e0f4dc7633e594",
+  "glbSha256": "e045187ecd1c4329041ea0131cf6a46d3f0af1ba23ff04dc0566d8dcf9fe3efc"
+}

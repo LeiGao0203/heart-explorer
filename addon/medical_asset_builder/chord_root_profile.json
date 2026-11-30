@@ -1,0 +1,15 @@
+{
+  "width": 0.022,
+  "centers": {
+    "chord_root_bend_02": 0.665,
+    "chord_root_bend_03": 0.68,
+    "chord_root_bend_04": 0.6950000000000001,
+    "chord_root_bend_10": 0.785,
+    "chord_root_bend_11": 0.8,
+    "chord_root_bend_12": 0.815,
+    "chord_root_bend_13": 0.83,
+    "chord_root_bend_14": 0.845,
+    "chord_root_bend_15": 0.86
+  },
+  "morphScale": 32
+}

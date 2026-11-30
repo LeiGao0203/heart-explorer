@@ -1,0 +1,65 @@
+{
+  "edits": [
+    {
+      "side": "lv",
+      "tube": 57,
+      "neighbour": 49,
+      "fixedBendRings": [
+        1,
+        13
+      ],
+      "peakMm": 0.3,
+      "directionGltf": [
+        -0.11627107579170758,
+        -0.897255895805863,
+        0.42592592592592593
+      ]
+    },
+    {
+      "side": "rv",
+      "tube": 17,
+      "neighbour": 5,
+      "fixedBendRings": [
+        3,
+        11
+      ],
+      "peakMm": 1.8,
+      "directionGltf": [
+        0.5103932961540508,
+        -0.32467043558939024,
+        0.7962962962962963
+      ]
+    }
+  ],
+  "release": {
+    "assetVersion": "1.30-anatomy",
+    "changedNodes": [
+      "heart.chordae_lv__0",
+      "heart.chordae_rv__0"
+    ],
+    "unchangedNodes": 65,
+    "sameRouteCoordinatesAndTargets": true,
+    "identicalVascularDomainNodes": [
+      "heart.aorta__0",
+      "heart.aorta__1",
+      "heart.aorta__2",
+      "heart.aorta__3",
+      "heart.aorta__4",
+      "heart.aorta__5",
+      "heart.ivc__0",
+      "heart.lpa__0",
+      "heart.pulmonary_trunk__0",
+      "heart.pulmonary_trunk__1",
+      "heart.pv_left__0",
+      "heart.pv_left__1",
+      "heart.pv_right__0",
+      "heart.pv_right__1",
+      "heart.rpa__0",
+      "heart.svc__0"
+    ],
+    "sourceHashes": {
+      "public/assets/heart.glb": "38426cd81c83ff737904ee6a3a768087dcb187d0e2c9fcdfeab2873462d315fc",
+      "public/assets/heart.asset.json": "0f63a53370f636783f1d435f469086d7fb450bf0ea160832d4d8c3dc90e834f7"
+    }
+  }
+}

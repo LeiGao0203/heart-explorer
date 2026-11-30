@@ -1,0 +1,281 @@
+{
+  "versions": [
+    "1.30",
+    "1.31",
+    "1.32"
+  ],
+  "sha256": [
+    "38426cd81c83ff737904ee6a3a768087dcb187d0e2c9fcdfeab2873462d315fc",
+    "e597816674556dcdaacb04622f6e887c0fe6a20da5fb6c240d6ced01d8ad1d54",
+    "51b4a385ee6cfc033861300dc5865e942b79ee5b186ab7e8a6134528a274fe07"
+  ],
+  "faceIndex": "zero-based local triangle index on each chord",
+  "checks": [
+    {
+      "phase": 0.11856249999999999,
+      "pair": [
+        56,
+        57
+      ],
+      "counts": [
+        42,
+        43,
+        42
+      ],
+      "gainedIn131": [
+        [
+          25,
+          18
+        ],
+        [
+          26,
+          17
+        ],
+        [
+          27,
+          17
+        ],
+        [
+          40,
+          18
+        ],
+        [
+          40,
+          19
+        ],
+        [
+          42,
+          17
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          42,
+          35
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          42,
+          34
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          42,
+          34
+        ]
+      ]
+    },
+    {
+      "phase": 0.1191875,
+      "pair": [
+        55,
+        57
+      ],
+      "counts": [
+        34,
+        35,
+        34
+      ],
+      "gainedIn131": [
+        [
+          27,
+          16
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          27,
+          16
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          27,
+          16
+        ]
+      ]
+    },
+    {
+      "phase": 0.1204375,
+      "pair": [
+        56,
+        62
+      ],
+      "counts": [
+        45,
+        46,
+        45
+      ],
+      "gainedIn131": [
+        [
+          49,
+          45
+        ],
+        [
+          49,
+          58
+        ],
+        [
+          51,
+          59
+        ],
+        [
+          64,
+          58
+        ],
+        [
+          66,
+          58
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          49,
+          45
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          49,
+          45
+        ]
+      ]
+    },
+    {
+      "phase": 0.1206875,
+      "pair": [
+        56,
+        57
+      ],
+      "counts": [
+        49,
+        50,
+        49
+      ],
+      "gainedIn131": [
+        [
+          44,
+          31
+        ],
+        [
+          44,
+          46
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          44,
+          31
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          44,
+          31
+        ]
+      ]
+    },
+    {
+      "phase": 0.12081249999999999,
+      "pair": [
+        56,
+        62
+      ],
+      "counts": [
+        43,
+        44,
+        43
+      ],
+      "gainedIn131": [
+        [
+          50,
+          59
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          50,
+          59
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          50,
+          59
+        ]
+      ]
+    },
+    {
+      "phase": 0.5651875,
+      "pair": [
+        56,
+        62
+      ],
+      "counts": [
+        47,
+        48,
+        47
+      ],
+      "gainedIn131": [
+        [
+          50,
+          59
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          50,
+          59
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          50,
+          59
+        ]
+      ]
+    },
+    {
+      "phase": 0.5686875,
+      "pair": [
+        55,
+        57
+      ],
+      "counts": [
+        36,
+        37,
+        36
+      ],
+      "gainedIn131": [
+        [
+          26,
+          18
+        ]
+      ],
+      "originalGainsRemoved": [
+        [
+          26,
+          18
+        ]
+      ],
+      "newAgainst131": [],
+      "removedAgainst131": [
+        [
+          26,
+          18
+        ]
+      ]
+    }
+  ],
+  "passed": true
+}

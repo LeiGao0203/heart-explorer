@@ -1,0 +1,157 @@
+{
+  "reviewDate": "2026-09-12",
+  "scope": "Anatomical relationships and source-preserving display refinement. No independent anatomical accuracy validation.",
+  "references": [
+    {
+      "id": "chen2014",
+      "category": "Peer-reviewed paper",
+      "title": "Chen et al. — CT and MRI of the Coronary Sinus (2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4195839/",
+      "access": "Full article and figure captions read",
+      "supports": "Posterior AV-groove course, RA drainage and the distinction between normal anatomy and anomalous connections.",
+      "doesNotSupport": "Donor-specific coordinates, tissue thickness, or calibration of this atlas."
+    },
+    {
+      "id": "holda2015",
+      "category": "Peer-reviewed paper",
+      "title": "Hołda et al. — Thebesian valve variations (2015)",
+      "url": "https://academic.oup.com/europace/article/17/6/921/2398688",
+      "access": "Full article read",
+      "supports": "Variable morphology and the observed right ostial margin of attachment in the studied hearts.",
+      "doesNotSupport": "A universal valve shape, required valve presence, or dimensions of this atlas donor."
+    },
+    {
+      "id": "wilcox2013",
+      "category": "Anatomy monograph",
+      "title": "Wilcox’s Surgical Anatomy of the Heart, 4th ed. — public chapter preview",
+      "url": "https://api.pageplace.de/preview/DT0400.9781107287679_A24418096/preview-9781107287679_A24418096.pdf",
+      "access": "Public 40-page preview read; chapter 2, printed pp. 24–29, figures 2.26–2.32",
+      "supports": "RA septal relationships, Koch triangle boundaries, and Eustachian ridge separating the IVC and CS mouths.",
+      "doesNotSupport": "Access to the complete book; segmentation of fibrous or conduction tissue. Several illustrated specimens show abnormalities and are not normal-size templates."
+    },
+    {
+      "id": "esc2021",
+      "category": "Professional society",
+      "title": "ESC / Europace — Peculiarities in coronary sinus anatomy (2021)",
+      "url": "https://esc365.escardio.org/journal/53808",
+      "access": "Society-hosted study abstract read",
+      "supports": "A 560-heart study showing heterogeneous Thebesian valve forms and incomplete prevalence.",
+      "doesNotSupport": "An ESC geometry standard or guideline; this is a research abstract, not society endorsement of the model."
+    },
+    {
+      "id": "umn-cs",
+      "category": "University anatomy atlas",
+      "title": "University of Minnesota — Coronary Sinus",
+      "url": "https://www.vhlab.umn.edu/atlas/cardiac-veins/coronary-sinus/",
+      "access": "Anatomical description read; media not redistributed",
+      "supports": "CS location in the posterior coronary sulcus, RA ostium between IVC and tricuspid valve, and variable Thebesian coverage.",
+      "doesNotSupport": "Coordinates or quantitative precision of the current Z-Anatomy specimen."
+    },
+    {
+      "id": "mmwhs",
+      "category": "Public CT / MRI dataset",
+      "title": "MM-WHS — Multi-Modality Whole Heart Segmentation",
+      "url": "https://zmiclab.github.io/zxh/0/mmwhs/",
+      "access": "Official dataset documentation only; no scans downloaded",
+      "supports": "Whole-heart CT/MRI segmentation and future chamber-scale comparison; official page describes 120 images.",
+      "doesNotSupport": "Fine-valve or coronary-sinus truth for this asset. Registration/use terms and non-redistribution conditions apply."
+    },
+    {
+      "id": "amrg",
+      "category": "Public MRI dataset",
+      "title": "Cardiac Atlas Project — AMRG Cardiac MRI Atlas",
+      "url": "https://www.cardiacatlas.org/amrg-cardiac-atlas/",
+      "access": "Official protocol read; 17 complete DICOM frames decoded and CRC-checked from a partial download",
+      "supports": "Independent MRI acquisition and image-orientation reference only. Decoded frames have 1.25 mm pixels and 6 mm thickness.",
+      "doesNotSupport": "A complete MRI volume, CS segmentation, registration to the model, or submillimetre leaflet accuracy."
+    },
+    {
+      "id": "hipct",
+      "category": "Public phase-contrast CT dataset",
+      "title": "Human Organ Atlas — LADAF-2021-17 heart",
+      "url": "https://human-organ-atlas.esrf.fr/datasets/1659197537",
+      "access": "Existing local 158.8 micrometre whole-heart archive and provenance inspected",
+      "supports": "Independent ex-vivo tissue imagery for future anatomy review; DOI 10.15151/ESRF-DC-1634390196.",
+      "doesNotSupport": "The atlas donor, registered fine-structure truth or a claim that model accuracy equals scan voxel spacing."
+    },
+    {
+      "id": "umn-gcv",
+      "category": "University anatomy atlas",
+      "title": "University of Minnesota — Great Cardiac Vein",
+      "url": "https://www.vhlab.umn.edu/atlas/cardiac-veins/great-cardiac-vein/",
+      "access": "Anatomical description read; media not redistributed",
+      "supports": "Great cardiac vein continuity with the coronary sinus and its anterior interventricular course; variable valve of Vieussens.",
+      "doesNotSupport": "A measured CS/GCV naming boundary, the presence or geometry of a valve in this atlas, or authored wall thickness."
+    },
+    {
+      "id": "habib2009",
+      "category": "Peer-reviewed paper",
+      "title": "Habib et al. — Coronary sinus venous anatomy (2009)",
+      "url": "https://academic.oup.com/europace/article/11/suppl_5/v15/466150",
+      "access": "Full text: coronary sinus anatomy and ventricular vein sections read",
+      "supports": "MCV course and posterior LV venous drainage variability.",
+      "doesNotSupport": "A universal branching pattern, donor dimensions, or a mandate to merge nearby vessels."
+    },
+    {
+      "id": "umn-piv",
+      "category": "University anatomy atlas",
+      "title": "University of Minnesota — Posterior Interventricular Vein",
+      "url": "https://www.vhlab.umn.edu/atlas/cardiac-veins/posterior-interventricular-vein/index.shtml",
+      "access": "Anatomical description read; media not redistributed",
+      "supports": "Posterior interventricular course and typical entry near the CS ostium.",
+      "doesNotSupport": "A donor-specific ostium or a required valve shape."
+    },
+    {
+      "id": "umn-pvlv",
+      "category": "University anatomy atlas",
+      "title": "University of Minnesota — Posterior Vein of the Left Ventricle",
+      "url": "https://www.vhlab.umn.edu/atlas/cardiac-veins/posterior-vein-of-the-left-ventricle/",
+      "access": "Anatomical description read; media not redistributed",
+      "supports": "Typical posterior LV venous drainage and its relationship to the distal sinus.",
+      "doesNotSupport": "Assignment of either source group to a named variant or measured wall thickness."
+    },
+    {
+      "id": "fipat-veins",
+      "category": "Anatomical terminology",
+      "title": "FIPAT / TAH — Cardiac vein terminology",
+      "url": "https://ifaa.unifr.ch/Public/TNAEntryPage/auto/part/LAEN/TAH40728%20P3%20EN.htm",
+      "access": "Cardiac veins partonomy page read; page identifies itself as work in progress",
+      "supports": "MCV/posterior interventricular and inferior/posterior LV vein terminology.",
+      "doesNotSupport": "Anatomical geometry validation, clinical guidance, or finality of a work-in-progress terminology page."
+    },
+    {
+      "id": "umn-coronary-arteries",
+      "category": "University anatomy atlas",
+      "title": "University of Minnesota — Coronary Arterial Anatomy",
+      "url": "https://www.vhlab.umn.edu/atlas/coronary-system-tutorial/coronary-arterial-anatomy.shtml",
+      "access": "Official atlas text and reconstruction caption read",
+      "supports": "Left main bifurcation, LAD anterior interventricular course and variable diagonal/septal branches.",
+      "doesNotSupport": "The atlas specimen coordinates, exact branch identities or authored collar dimensions in this model."
+    },
+    {
+      "id": "villa2016",
+      "category": "Peer-reviewed paper",
+      "title": "Villa et al. — Coronary artery anomalies overview: The normal and the abnormal (2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919754/",
+      "access": "Full article body, normal anatomy table and coronary segmentation figure caption read",
+      "supports": "LM/LAD/LCX relationships, LAD diagonal and septal branches and normal anatomical variation.",
+      "doesNotSupport": "Registration to this source donor, diameter calibration, flow or complete branch connectivity."
+    },
+    {
+      "id": "secomb2016",
+      "category": "Peer-reviewed paper",
+      "title": "Secomb — Hemodynamics (2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958049/",
+      "access": "Full article and arterial compliance, Windkessel and pulsatile-flow sections read",
+      "supports": "Qualitative distinction between intermittent ventricular ejection and downstream arterial flow, and the dependence of flow on vascular geometry and wall properties.",
+      "doesNotSupport": "The authored pulse shape, marker speed, individual flow trajectories or donor-specific hemodynamic accuracy."
+    }
+  ],
+  "heldOutChange": {
+    "name": "Coronary sinus / right atrium Boolean union",
+    "status": "excluded_from_product",
+    "reason": "Candidate intersections depended on temporary closure surfaces or introduced unsupported proximal relocation. A paired native RA/CS junction was not established.",
+    "nextEvidenceNeeded": "Reviewed local inner/outer atrial wall and CS ostial segmentation, with a defensible registration to this atlas."
+  },
+  "reviewVersion": "1.22"
+}

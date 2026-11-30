@@ -1,0 +1,1183 @@
+{
+  "baselineBlendSha256": "95b9fad550a40dfffe1af50ac7650a6f65dd16ea970994536d8eb5cf3f1f2149",
+  "bends": {
+    "lv": {
+      "59": [
+        0.04,
+        20,
+        [
+          0.683857774499782,
+          0.35297825607804817,
+          -0.6385490544917479
+        ]
+      ]
+    }
+  },
+  "phases": {
+    "lv": [
+      {
+        "phase": 0.0,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.0125,
+        "minNormalCosine": 0.9977214862136417,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.025,
+        "minNormalCosine": 0.9977199374276037,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.037500000000000006,
+        "minNormalCosine": 0.997717649812219,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.05,
+        "minNormalCosine": 0.9977148503108743,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.0625,
+        "minNormalCosine": 0.9977117234811195,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.07500000000000001,
+        "minNormalCosine": 0.9977086008127695,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.08750000000000001,
+        "minNormalCosine": 0.9977056346327882,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.1,
+        "minNormalCosine": 0.9977030765457675,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.1125,
+        "minNormalCosine": 0.9977011865749326,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.118,
+        "minNormalCosine": 0.9982631761884018,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.125,
+        "minNormalCosine": 0.9999034966432421,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.13,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.1375,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.15000000000000002,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.1625,
+        "minNormalCosine": 0.9999999999999998,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.17500000000000002,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.1875,
+        "minNormalCosine": 0.9999999999999996,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.2,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.21250000000000002,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.225,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.23750000000000002,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.25,
+        "minNormalCosine": 0.9999999999999998,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.2625,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.275,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.28750000000000003,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.30000000000000004,
+        "minNormalCosine": 0.9999999999999998,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.3125,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.325,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.3375,
+        "minNormalCosine": 0.9999999999999996,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.35000000000000003,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.36250000000000004,
+        "minNormalCosine": 0.9999999999999998,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.375,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.3875,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.4,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.41250000000000003,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.42500000000000004,
+        "minNormalCosine": 0.9999999999999998,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.4375,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.45,
+        "minNormalCosine": 0.9999999999999996,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.4625,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.47500000000000003,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.48750000000000004,
+        "minNormalCosine": 0.9999999999999996,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.5,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.5125000000000001,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.525,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.5375,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.55,
+        "minNormalCosine": 0.9999999999999997,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.557,
+        "minNormalCosine": 0.9999534907739389,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.5625,
+        "minNormalCosine": 0.9996138803479504,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.566,
+        "minNormalCosine": 0.9991308290002158,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.5750000000000001,
+        "minNormalCosine": 0.9979162870428657,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.5875,
+        "minNormalCosine": 0.9979118350167642,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.6000000000000001,
+        "minNormalCosine": 0.9979060517070852,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.6125,
+        "minNormalCosine": 0.9978992846864696,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.625,
+        "minNormalCosine": 0.9978918035627007,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.6375000000000001,
+        "minNormalCosine": 0.9978842239128415,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.65,
+        "minNormalCosine": 0.9978757968489412,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.6625000000000001,
+        "minNormalCosine": 0.9978672147865683,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.675,
+        "minNormalCosine": 0.9978584898892442,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.6875,
+        "minNormalCosine": 0.9978497292859614,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.7000000000000001,
+        "minNormalCosine": 0.9978404833758351,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.7125,
+        "minNormalCosine": 0.9978307448079181,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.7250000000000001,
+        "minNormalCosine": 0.9978211380343636,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.7375,
+        "minNormalCosine": 0.9978114481913581,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.75,
+        "minNormalCosine": 0.9978017085848978,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.7625000000000001,
+        "minNormalCosine": 0.9977920977180058,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.775,
+        "minNormalCosine": 0.9977827542696425,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.7875000000000001,
+        "minNormalCosine": 0.9977736414254939,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8,
+        "minNormalCosine": 0.9977649826303733,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8125,
+        "minNormalCosine": 0.9977568346565172,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8250000000000001,
+        "minNormalCosine": 0.997749284469759,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8375,
+        "minNormalCosine": 0.9977423597851358,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8500000000000001,
+        "minNormalCosine": 0.9977363973780887,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8625,
+        "minNormalCosine": 0.9977312690937553,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.875,
+        "minNormalCosine": 0.9977272221537935,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.8875000000000001,
+        "minNormalCosine": 0.9977242721265315,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9,
+        "minNormalCosine": 0.997722514334581,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9125000000000001,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.925,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9375,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9500000000000001,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9625,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9750000000000001,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 0.9875,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      },
+      {
+        "phase": 1.0,
+        "minNormalCosine": 0.997722079409241,
+        "interChordBefore": {},
+        "interChordAfter": {}
+      }
+    ]
+  },
+  "release": {
+    "assetVersion": "1.28-anatomy",
+    "changedNodes": [
+      "heart.chordae_lv__0"
+    ],
+    "unchangedNodes": 66,
+    "sameRouteCoordinatesAndTargets": true,
+    "identicalVascularDomainNodes": [
+      "heart.aorta__0",
+      "heart.aorta__1",
+      "heart.aorta__2",
+      "heart.aorta__3",
+      "heart.aorta__4",
+      "heart.aorta__5",
+      "heart.ivc__0",
+      "heart.lpa__0",
+      "heart.pulmonary_trunk__0",
+      "heart.pulmonary_trunk__1",
+      "heart.pv_left__0",
+      "heart.pv_left__1",
+      "heart.pv_right__0",
+      "heart.pv_right__1",
+      "heart.rpa__0",
+      "heart.svc__0"
+    ],
+    "sourceHashes": {
+      "public/assets/heart.glb": "a54e6b7c7dddf6832c0f871da388268defbceba34a604b301a3998a280fd9217",
+      "public/assets/heart.asset.json": "c816243766c0e2979ca309262c3d6910516b6e11c892fa46d5ed495519011d1c"
+    }
+  },
+  "candidateBlendSha256": "69e443da69c7404dd1fcca771b19d5406d0e092899544d03e5bda5ddf448439b",
+  "perTube": {
+    "lv59": {
+      "old": {
+        "pairs": 86,
+        "positiveSamples": 45
+      },
+      "new": {
+        "pairs": 0,
+        "positiveSamples": 0
+      }
+    }
+  },
+  "other126HitRowsIdentical": true,
+  "webGlbCountsBySample": {
+    "old": [
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 1
+      },
+      {
+        "lv59": 1
+      },
+      {
+        "lv59": 1
+      },
+      {
+        "lv59": 1
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      },
+      {
+        "lv59": 2
+      }
+    ],
+    "new": [
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      },
+      {
+        "lv59": 0
+      }
+    ]
+  },
+  "phaseSamples": [
+    0.0,
+    0.0125,
+    0.025,
+    0.037500000000000006,
+    0.05,
+    0.0625,
+    0.07500000000000001,
+    0.08750000000000001,
+    0.1,
+    0.1125,
+    0.118,
+    0.125,
+    0.13,
+    0.1375,
+    0.15000000000000002,
+    0.1625,
+    0.17500000000000002,
+    0.1875,
+    0.2,
+    0.21250000000000002,
+    0.225,
+    0.23750000000000002,
+    0.25,
+    0.2625,
+    0.275,
+    0.28750000000000003,
+    0.30000000000000004,
+    0.3125,
+    0.325,
+    0.3375,
+    0.35000000000000003,
+    0.36250000000000004,
+    0.375,
+    0.3875,
+    0.4,
+    0.41250000000000003,
+    0.42500000000000004,
+    0.4375,
+    0.45,
+    0.4625,
+    0.47500000000000003,
+    0.48750000000000004,
+    0.5,
+    0.5125000000000001,
+    0.525,
+    0.5375,
+    0.55,
+    0.557,
+    0.5625,
+    0.566,
+    0.5750000000000001,
+    0.5875,
+    0.6000000000000001,
+    0.6125,
+    0.625,
+    0.6375000000000001,
+    0.65,
+    0.6625000000000001,
+    0.675,
+    0.6875,
+    0.7000000000000001,
+    0.7125,
+    0.7250000000000001,
+    0.7375,
+    0.75,
+    0.7625000000000001,
+    0.775,
+    0.7875000000000001,
+    0.8,
+    0.8125,
+    0.8250000000000001,
+    0.8375,
+    0.8500000000000001,
+    0.8625,
+    0.875,
+    0.8875000000000001,
+    0.9,
+    0.9125000000000001,
+    0.925,
+    0.9375,
+    0.9500000000000001,
+    0.9625,
+    0.9750000000000001,
+    0.9875,
+    1.0
+  ],
+  "maxDisplacementMm": 0.03999991662074413,
+  "maxEndpointDisplacementMm": 0.0,
+  "totalPairs": {
+    "old": 142,
+    "new": 56
+  }
+}

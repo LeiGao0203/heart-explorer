@@ -1,0 +1,1147 @@
+{
+  "nearCoincidentBasisPairs": [
+    {
+      "tubes": [
+        2,
+        58
+      ],
+      "maxVertexDistanceMm": 1.862645149230957e-06,
+      "leaflets": [
+        "anterior",
+        "inferior"
+      ]
+    },
+    {
+      "tubes": [
+        5,
+        55
+      ],
+      "maxVertexDistanceMm": 1.862645149230957e-06,
+      "leaflets": [
+        "anterior",
+        "inferior"
+      ]
+    },
+    {
+      "tubes": [
+        11,
+        24
+      ],
+      "maxVertexDistanceMm": 9.313225746154785e-07,
+      "leaflets": [
+        "anterior",
+        "septal"
+      ]
+    },
+    {
+      "tubes": [
+        14,
+        21
+      ],
+      "maxVertexDistanceMm": 3.7542813216794976e-06,
+      "leaflets": [
+        "anterior",
+        "septal"
+      ]
+    },
+    {
+      "tubes": [
+        30,
+        49
+      ],
+      "maxVertexDistanceMm": 1.1641532182693481e-06,
+      "leaflets": [
+        "septal",
+        "inferior"
+      ]
+    },
+    {
+      "tubes": [
+        33,
+        46
+      ],
+      "maxVertexDistanceMm": 4.16500117164066e-06,
+      "leaflets": [
+        "septal",
+        "inferior"
+      ]
+    }
+  ],
+  "nearToleranceMm": 0.0001,
+  "baseline": "1.29-anatomy",
+  "earliestVerified": "1.1",
+  "sourceSha256": "5df99a8a9d92edb22c17b3327ea820f8e6b2162af5309bb331cc4363fec0a348",
+  "commonOrigin": "Separate marginal paths on opposing leaflet free edges use the same closed point, nearest papillary support and radius. The path constructor derives its entire closed tube from those inputs. Open leaflet targets are distinct.",
+  "indexBase": 0,
+  "earliestSourceRingErrorMm": {
+    "start": 4.6566128730773926e-07,
+    "closed": 2.9103830456733704e-08,
+    "opened": 2.3283064365386963e-07
+  },
+  "blenderVsExportChannelErrorMm": {
+    "Basis": 0.0,
+    "ventricular_systole": 0.0,
+    "atrial_systole": 0.0,
+    "isovolumic_contraction": 0.0,
+    "isovolumic_untwist": 0.0,
+    "valve_open": 0.0,
+    "ventricular_valve_coupling": 0.0,
+    "atrial_valve_coupling": 0.0,
+    "ivc_valve_coupling": 0.0,
+    "untwist_valve_coupling": 0.0
+  },
+  "trajectorySamples": 783,
+  "closedSamples": 203,
+  "leafletOpeningSamples": 262,
+  "groups": [
+    {
+      "tubes": [
+        0,
+        60
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008990135043859482,
+            -0.009140871465206146,
+            -0.02888837456703186
+          ],
+          "closed": [
+            -0.04129266366362572,
+            -0.015996340662240982,
+            -0.03416327387094498
+          ],
+          "opened": [
+            -0.0408419705927372,
+            -0.01844351924955845,
+            -0.033396460115909576
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008990135043859482,
+            -0.009140871465206146,
+            -0.02888837456703186
+          ],
+          "closed": [
+            -0.04129266366362572,
+            -0.015996340662240982,
+            -0.03416327387094498
+          ],
+          "opened": [
+            -0.041334398090839386,
+            -0.016899537295103073,
+            -0.03629465401172638
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 3.229822111320851
+    },
+    {
+      "tubes": [
+        1,
+        59
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009026428684592247,
+            -0.009147003293037415,
+            -0.028658151626586914
+          ],
+          "closed": [
+            -0.03990630805492401,
+            -0.014693996869027615,
+            -0.033472973853349686
+          ],
+          "opened": [
+            -0.03903760388493538,
+            -0.019397949799895287,
+            -0.03187747672200203
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009026428684592247,
+            -0.009147003293037415,
+            -0.028658151626586914
+          ],
+          "closed": [
+            -0.03990630805492401,
+            -0.014693996869027615,
+            -0.033472973853349686
+          ],
+          "opened": [
+            -0.039925191551446915,
+            -0.016349636018276215,
+            -0.037657372653484344
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 6.365665370715255
+    },
+    {
+      "tubes": [
+        3,
+        57
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.037099018692970276,
+            -0.012108503840863705,
+            -0.03210263326764107
+          ],
+          "opened": [
+            -0.035349369049072266,
+            -0.02088654227554798,
+            -0.028686698526144028
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.037099018692970276,
+            -0.012108503840863705,
+            -0.03210263326764107
+          ],
+          "opened": [
+            -0.03691680729389191,
+            -0.014833450317382812,
+            -0.04005662724375725
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 12.13167991784809
+    },
+    {
+      "tubes": [
+        4,
+        56
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.03569301217794418,
+            -0.010817069560289383,
+            -0.03141816332936287
+          ],
+          "opened": [
+            -0.033417750149965286,
+            -0.020881807431578636,
+            -0.027068767696619034
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.03569301217794418,
+            -0.010817069560289383,
+            -0.03141816332936287
+          ],
+          "opened": [
+            -0.03539760038256645,
+            -0.013866130262613297,
+            -0.041044846177101135
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 14.596524462295298
+    },
+    {
+      "tubes": [
+        6,
+        54
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.03288084268569946,
+            -0.008234288543462753,
+            -0.030049271881580353
+          ],
+          "opened": [
+            -0.029914267361164093,
+            -0.02003302052617073,
+            -0.023916877806186676
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.03288084268569946,
+            -0.008234288543462753,
+            -0.030049271881580353
+          ],
+          "opened": [
+            -0.03246133401989937,
+            -0.011533595621585846,
+            -0.04247784614562988
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 19.111187819834377
+    },
+    {
+      "tubes": [
+        7,
+        53
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.031474754214286804,
+            -0.006942899897694588,
+            -0.029364826157689095
+          ],
+          "opened": [
+            -0.02846435457468033,
+            -0.01941548101603985,
+            -0.022223755717277527
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009080558083951473,
+            -0.008512742817401886,
+            -0.02894747257232666
+          ],
+          "closed": [
+            -0.031474754214286804,
+            -0.006942899897694588,
+            -0.029364826157689095
+          ],
+          "opened": [
+            -0.031096208840608597,
+            -0.010179376229643822,
+            -0.04286584258079529
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 21.634144736390926
+    },
+    {
+      "tubes": [
+        8,
+        27,
+        52
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.030068667605519295,
+            -0.005651511251926422,
+            -0.028680380433797836
+          ],
+          "opened": [
+            -0.027192309498786926,
+            -0.018588148057460785,
+            -0.020418459549546242
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.030068667605519295,
+            -0.005651511251926422,
+            -0.028680380433797836
+          ],
+          "opened": [
+            -0.018709920346736908,
+            0.00223745359107852,
+            -0.028189757838845253
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.030068667605519295,
+            -0.005651511251926422,
+            -0.028680380433797836
+          ],
+          "opened": [
+            -0.029895145446062088,
+            -0.008703157305717468,
+            -0.04307025671005249
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 21.619724331568374
+    },
+    {
+      "tubes": [
+        9,
+        26
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.029655758291482925,
+            -0.004869012162089348,
+            -0.0267843808978796
+          ],
+          "opened": [
+            -0.026298750191926956,
+            -0.017223665490746498,
+            -0.018630342558026314
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.029655758291482925,
+            -0.004869012162089348,
+            -0.0267843808978796
+          ],
+          "opened": [
+            -0.018556617200374603,
+            0.0021257097832858562,
+            -0.026416966691613197
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 21.70069261044046
+    },
+    {
+      "tubes": [
+        10,
+        25
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.029242848977446556,
+            -0.004086512606590986,
+            -0.024888381361961365
+          ],
+          "opened": [
+            -0.025639235973358154,
+            -0.015311039984226227,
+            -0.017278382554650307
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009043783880770206,
+            -0.007905341684818268,
+            -0.028616905212402344
+          ],
+          "closed": [
+            -0.029242848977446556,
+            -0.004086512606590986,
+            -0.024888381361961365
+          ],
+          "opened": [
+            -0.01868964359164238,
+            0.00206132885068655,
+            -0.024583885446190834
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 19.56201316434982
+    },
+    {
+      "tubes": [
+        12,
+        23
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009038935415446758,
+            -0.007906035520136356,
+            -0.028603894636034966
+          ],
+          "closed": [
+            -0.02841702662408352,
+            -0.002521517453715205,
+            -0.021096384152770042
+          ],
+          "opened": [
+            -0.02504945918917656,
+            -0.011082703247666359,
+            -0.014616245403885841
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.009038935415446758,
+            -0.007906035520136356,
+            -0.028603894636034966
+          ],
+          "closed": [
+            -0.02841702662408352,
+            -0.002521517453715205,
+            -0.021096384152770042
+          ],
+          "opened": [
+            -0.019784260541200638,
+            0.0019951730500906706,
+            -0.020794253796339035
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 15.036044945401976
+    },
+    {
+      "tubes": [
+        13,
+        22
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00892829429358244,
+            -0.007921859622001648,
+            -0.028306961059570312
+          ],
+          "closed": [
+            -0.028004033491015434,
+            -0.0017390631837770343,
+            -0.019200406968593597
+          ],
+          "opened": [
+            -0.02506224624812603,
+            -0.008694914169609547,
+            -0.013510632328689098
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00892829429358244,
+            -0.007921859622001648,
+            -0.028306961059570312
+          ],
+          "closed": [
+            -0.028004033491015434,
+            -0.0017390631837770343,
+            -0.019200406968593597
+          ],
+          "opened": [
+            -0.020755639299750328,
+            0.0019620906095951796,
+            -0.018873821943998337
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 12.457508913622037
+    },
+    {
+      "tubes": [
+        15,
+        20
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00892829429358244,
+            -0.007921859622001648,
+            -0.028306961059570312
+          ],
+          "closed": [
+            -0.027173325419425964,
+            -0.0001767790236044675,
+            -0.015409857034683228
+          ],
+          "opened": [
+            -0.02526271529495716,
+            -0.0037108883261680603,
+            -0.011847385205328465
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00892829429358244,
+            -0.007921859622001648,
+            -0.028306961059570312
+          ],
+          "closed": [
+            -0.027173325419425964,
+            -0.0001767790236044675,
+            -0.015409857034683228
+          ],
+          "opened": [
+            -0.023336166515946388,
+            0.0018238091142848134,
+            -0.0151005694642663
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 6.6723219365421365
+    },
+    {
+      "tubes": [
+        16,
+        19
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "anterior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00892829429358244,
+            -0.007921859622001648,
+            -0.028306961059570312
+          ],
+          "closed": [
+            -0.026740683242678642,
+            0.0005947649478912354,
+            -0.0135197089985013
+          ],
+          "opened": [
+            -0.025647027418017387,
+            -0.0011309291003271937,
+            -0.01151384599506855
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00892829429358244,
+            -0.007921859622001648,
+            -0.028306961059570312
+          ],
+          "closed": [
+            -0.026740683242678642,
+            0.0005947649478912354,
+            -0.0135197089985013
+          ],
+          "opened": [
+            -0.02480103075504303,
+            0.0016377388965338469,
+            -0.01332826167345047
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 3.4129126782474244
+    },
+    {
+      "tubes": [
+        28,
+        51
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008982694707810879,
+            -0.007646302226930857,
+            -0.028853226453065872
+          ],
+          "closed": [
+            -0.02990339696407318,
+            -0.0039293281733989716,
+            -0.030186962336301804
+          ],
+          "opened": [
+            -0.019006453454494476,
+            0.0030175535939633846,
+            -0.029805149883031845
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008982694707810879,
+            -0.007646302226930857,
+            -0.028853226453065872
+          ],
+          "closed": [
+            -0.02990339696407318,
+            -0.0039293281733989716,
+            -0.030186962336301804
+          ],
+          "opened": [
+            -0.02918398007750511,
+            -0.007000621408224106,
+            -0.04365914687514305
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 19.908637760642222
+    },
+    {
+      "tubes": [
+        29,
+        50
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00896899402141571,
+            -0.007588207721710205,
+            -0.02890622615814209
+          ],
+          "closed": [
+            -0.02973812445998192,
+            -0.0022071453277021646,
+            -0.03169354423880577
+          ],
+          "opened": [
+            -0.019561951979994774,
+            0.003893602639436722,
+            -0.031367361545562744
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00896899402141571,
+            -0.007588207721710205,
+            -0.02890622615814209
+          ],
+          "closed": [
+            -0.02973812445998192,
+            -0.0022071453277021646,
+            -0.03169354423880577
+          ],
+          "opened": [
+            -0.02863973006606102,
+            -0.005180941428989172,
+            -0.044136013835668564
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 18.10799134345821
+    },
+    {
+      "tubes": [
+        31,
+        48
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00896899402141571,
+            -0.007588207721710205,
+            -0.02890622615814209
+          ],
+          "closed": [
+            -0.029407577589154243,
+            0.0012372172204777598,
+            -0.03470670431852341
+          ],
+          "opened": [
+            -0.02127005159854889,
+            0.005906100384891033,
+            -0.03446920961141586
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00896899402141571,
+            -0.007588207721710205,
+            -0.02890622615814209
+          ],
+          "closed": [
+            -0.029407577589154243,
+            0.0012372172204777598,
+            -0.03470670431852341
+          ],
+          "opened": [
+            -0.027925629168748856,
+            -0.0012132222764194012,
+            -0.04470000043511391
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 14.12977525748592
+    },
+    {
+      "tubes": [
+        32,
+        47
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00896899402141571,
+            -0.007588207721710205,
+            -0.02890622615814209
+          ],
+          "closed": [
+            -0.029242224991321564,
+            0.0029593559447675943,
+            -0.036213312298059464
+          ],
+          "opened": [
+            -0.02231048233807087,
+            0.006949444301426411,
+            -0.03608955815434456
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.00896899402141571,
+            -0.007588207721710205,
+            -0.02890622615814209
+          ],
+          "closed": [
+            -0.029242224991321564,
+            0.0029593559447675943,
+            -0.036213312298059464
+          ],
+          "opened": [
+            -0.02776270918548107,
+            0.0009008727502077818,
+            -0.04463128745555878
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 11.7941275263091
+    },
+    {
+      "tubes": [
+        34,
+        45
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008842761628329754,
+            -0.007584072649478912,
+            -0.02921605110168457
+          ],
+          "closed": [
+            -0.028906796127557755,
+            0.006401007529348135,
+            -0.0392279215157032
+          ],
+          "opened": [
+            -0.024975212290883064,
+            0.008854947984218597,
+            -0.03942161053419113
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008842761628329754,
+            -0.007584072649478912,
+            -0.02921605110168457
+          ],
+          "closed": [
+            -0.028906796127557755,
+            0.006401007529348135,
+            -0.0392279215157032
+          ],
+          "opened": [
+            -0.02788776345551014,
+            0.005375372711569071,
+            -0.043912071734666824
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 6.327926090081629
+    },
+    {
+      "tubes": [
+        35,
+        44
+      ],
+      "attachments": [
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "septal",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008842761628329754,
+            -0.007584072649478912,
+            -0.02921605110168457
+          ],
+          "closed": [
+            -0.02872178889811039,
+            0.008112234994769096,
+            -0.04074035957455635
+          ],
+          "opened": [
+            -0.02666454203426838,
+            0.009461794048547745,
+            -0.04093156382441521
+          ],
+          "surfaceDistanceMm": 0.0
+        },
+        {
+          "valve": "heart.tricuspid",
+          "leaflet": "inferior",
+          "kind": "marginal",
+          "support": "heart.papillary_rv__2",
+          "start": [
+            -0.008842761628329754,
+            -0.007584072649478912,
+            -0.02921605110168457
+          ],
+          "closed": [
+            -0.02872178889811039,
+            0.008112234994769096,
+            -0.04074035957455635
+          ],
+          "opened": [
+            -0.0281252209097147,
+            0.007689883001148701,
+            -0.043285734951496124
+          ],
+          "surfaceDistanceMm": 0.0
+        }
+      ],
+      "coincidentClosedSamples": 203,
+      "minTipSeparationFullyOpenMm": 3.2848938170974593
+    }
+  ]
+}

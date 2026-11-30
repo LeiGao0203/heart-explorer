@@ -1,0 +1,779 @@
+{
+  "blendSha256": "e2de1f8fca752452e841c5af23e361d56f1aa4e5c1c4fa73e3633d201055d458",
+  "phaseSamples": [
+    0.0,
+    0.0125,
+    0.025,
+    0.037500000000000006,
+    0.05,
+    0.0625,
+    0.07500000000000001,
+    0.08750000000000001,
+    0.1,
+    0.1125,
+    0.118,
+    0.125,
+    0.13,
+    0.1375,
+    0.15000000000000002,
+    0.1625,
+    0.17500000000000002,
+    0.1875,
+    0.2,
+    0.21250000000000002,
+    0.225,
+    0.23750000000000002,
+    0.25,
+    0.2625,
+    0.275,
+    0.28750000000000003,
+    0.30000000000000004,
+    0.3125,
+    0.325,
+    0.3375,
+    0.35000000000000003,
+    0.36250000000000004,
+    0.375,
+    0.3875,
+    0.4,
+    0.41250000000000003,
+    0.42500000000000004,
+    0.4375,
+    0.45,
+    0.4625,
+    0.47500000000000003,
+    0.48750000000000004,
+    0.5,
+    0.5125000000000001,
+    0.525,
+    0.5375,
+    0.55,
+    0.557,
+    0.5625,
+    0.566,
+    0.5750000000000001,
+    0.5875,
+    0.6000000000000001,
+    0.6125,
+    0.625,
+    0.6375000000000001,
+    0.65,
+    0.6625000000000001,
+    0.675,
+    0.6875,
+    0.7000000000000001,
+    0.7125,
+    0.7250000000000001,
+    0.7375,
+    0.75,
+    0.7625000000000001,
+    0.775,
+    0.7875000000000001,
+    0.8,
+    0.8125,
+    0.8250000000000001,
+    0.8375,
+    0.8500000000000001,
+    0.8625,
+    0.875,
+    0.8875000000000001,
+    0.9,
+    0.9125000000000001,
+    0.925,
+    0.9375,
+    0.9500000000000001,
+    0.9625,
+    0.9750000000000001,
+    0.9875,
+    1.0
+  ],
+  "indexBase": 0,
+  "results": {
+    "lv": {
+      "object": "heart.chordae_lv__0",
+      "tubeCount": 64,
+      "hits": [
+        {
+          "sample": 0,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 0,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 1,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23838558530021803
+        },
+        {
+          "sample": 1,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1705948270026382
+        },
+        {
+          "sample": 2,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23760623039950468
+        },
+        {
+          "sample": 2,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17062534055652628
+        },
+        {
+          "sample": 3,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23644284537283788
+        },
+        {
+          "sample": 3,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1706816853821301
+        },
+        {
+          "sample": 4,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23502098651493528
+        },
+        {
+          "sample": 4,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17075862754158772
+        },
+        {
+          "sample": 5,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23346384707374007
+        },
+        {
+          "sample": 5,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17083118944625145
+        },
+        {
+          "sample": 6,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23188077146097724
+        },
+        {
+          "sample": 6,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 1,
+          "maxSpanMm": 0.015434888984768537
+        },
+        {
+          "sample": 7,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.2303977790216469
+        },
+        {
+          "sample": 7,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 1,
+          "maxSpanMm": 0.015334735161546159
+        },
+        {
+          "sample": 8,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.22911979963913257
+        },
+        {
+          "sample": 8,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 1,
+          "maxSpanMm": 0.015249974112289325
+        },
+        {
+          "sample": 9,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.2281813383932092
+        },
+        {
+          "sample": 9,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 1,
+          "maxSpanMm": 0.015186142381633013
+        },
+        {
+          "sample": 10,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 44,
+          "maxSpanMm": 0.22708614027975835
+        },
+        {
+          "sample": 49,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 18,
+          "maxSpanMm": 0.1842995645120786
+        },
+        {
+          "sample": 50,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.2125854900742033
+        },
+        {
+          "sample": 50,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17584384866459413
+        },
+        {
+          "sample": 51,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.21338391658429787
+        },
+        {
+          "sample": 51,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17613561672777303
+        },
+        {
+          "sample": 52,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 5,
+          "maxSpanMm": 0.21443919402224043
+        },
+        {
+          "sample": 52,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17647501600277973
+        },
+        {
+          "sample": 53,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 5,
+          "maxSpanMm": 0.2157009431233076
+        },
+        {
+          "sample": 53,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17681720918218977
+        },
+        {
+          "sample": 54,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.21713899955560698
+        },
+        {
+          "sample": 54,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17713984088837054
+        },
+        {
+          "sample": 55,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.21870167881670377
+        },
+        {
+          "sample": 55,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1773499762867833
+        },
+        {
+          "sample": 56,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.22034721841305602
+        },
+        {
+          "sample": 56,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17745557002525936
+        },
+        {
+          "sample": 57,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.22203770720925553
+        },
+        {
+          "sample": 57,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17736809503695128
+        },
+        {
+          "sample": 58,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.22372531847066948
+        },
+        {
+          "sample": 58,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17709508129242782
+        },
+        {
+          "sample": 59,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.22543439270365173
+        },
+        {
+          "sample": 59,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17666612277648377
+        },
+        {
+          "sample": 60,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.22722190340271597
+        },
+        {
+          "sample": 60,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17620925191463152
+        },
+        {
+          "sample": 61,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.2290553033657366
+        },
+        {
+          "sample": 61,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17574033208980597
+        },
+        {
+          "sample": 62,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.23094602698894942
+        },
+        {
+          "sample": 62,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17526093739495058
+        },
+        {
+          "sample": 63,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.23257844951420525
+        },
+        {
+          "sample": 63,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1747886595513542
+        },
+        {
+          "sample": 64,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 6,
+          "maxSpanMm": 0.23319297553949567
+        },
+        {
+          "sample": 64,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1743095628351246
+        },
+        {
+          "sample": 65,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 7,
+          "maxSpanMm": 0.23381293956857827
+        },
+        {
+          "sample": 65,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17385072284691006
+        },
+        {
+          "sample": 66,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 7,
+          "maxSpanMm": 0.23443181381278533
+        },
+        {
+          "sample": 66,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17340614446771374
+        },
+        {
+          "sample": 67,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 7,
+          "maxSpanMm": 0.23502661047697196
+        },
+        {
+          "sample": 67,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1729790596031135
+        },
+        {
+          "sample": 68,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23561455738564974
+        },
+        {
+          "sample": 68,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17256903331406961
+        },
+        {
+          "sample": 69,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.2361823263932593
+        },
+        {
+          "sample": 69,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1721824366307262
+        },
+        {
+          "sample": 70,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.2367173977913749
+        },
+        {
+          "sample": 70,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17182511318952012
+        },
+        {
+          "sample": 71,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.2371882993186854
+        },
+        {
+          "sample": 71,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17150596947966062
+        },
+        {
+          "sample": 72,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.2376292682401862
+        },
+        {
+          "sample": 72,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.1712256373213954
+        },
+        {
+          "sample": 73,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23799435143990172
+        },
+        {
+          "sample": 73,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17099733773098447
+        },
+        {
+          "sample": 74,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23829997970926947
+        },
+        {
+          "sample": 74,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17080913909772205
+        },
+        {
+          "sample": 75,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23850813135804805
+        },
+        {
+          "sample": 75,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17067421335878608
+        },
+        {
+          "sample": 76,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23864150423229602
+        },
+        {
+          "sample": 76,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17059847230080097
+        },
+        {
+          "sample": 77,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 77,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 78,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 78,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 79,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 79,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 80,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 80,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 81,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 81,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 82,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 82,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 83,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 83,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        },
+        {
+          "sample": 84,
+          "tube": 28,
+          "leaflet": "heart.mitral__anterior",
+          "pairs": 8,
+          "maxSpanMm": 0.23867377399451561
+        },
+        {
+          "sample": 84,
+          "tube": 59,
+          "leaflet": "heart.mitral__posterior",
+          "pairs": 2,
+          "maxSpanMm": 0.17057174860273464
+        }
+      ],
+      "trianglePairs": 467
+    },
+    "rv": {
+      "object": "heart.chordae_rv__0",
+      "tubeCount": 63,
+      "hits": [
+        {
+          "sample": 10,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 11,
+          "maxSpanMm": 0.21187197655319379
+        },
+        {
+          "sample": 10,
+          "tube": 61,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 17,
+          "maxSpanMm": 0.21717428063753316
+        },
+        {
+          "sample": 49,
+          "tube": 17,
+          "leaflet": "heart.tricuspid__anterior",
+          "pairs": 9,
+          "maxSpanMm": 0.1346210710168185
+        },
+        {
+          "sample": 49,
+          "tube": 62,
+          "leaflet": "heart.tricuspid__inferior",
+          "pairs": 19,
+          "maxSpanMm": 0.31770663492015483
+        }
+      ],
+      "trianglePairs": 56
+    }
+  }
+}

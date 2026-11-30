@@ -1,0 +1,26 @@
+{
+  "name": "heart-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node pipeline/validate_scope.mjs && node pipeline/validate_flow_domains.mjs && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "assets:build": "python3 pipeline/prepare_assets.py",
+    "addon:package": "python3 pipeline/package_addon.py",
+    "package:web": "node pipeline/package_web.mjs",
+    "assets:validate": "python3 pipeline/validate_asset.py",
+    "site:start": "node pipeline/site_server.mjs start",
+    "site:status": "node pipeline/site_server.mjs status"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "lucide": "0.468.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.1",
+    "playwright": "1.55.0"
+  }
+}

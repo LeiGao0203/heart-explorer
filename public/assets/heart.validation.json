@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "Generic teaching atlas; no patient-specific or independent expert validation.",
+    "AV apparatus and atrial fine structures include literature-constrained reconstructions. Authored dimensions and branching are not measured tissue anatomy.",
+    "Fossa floor and limbus are fitted surface reconstructions on retained atlas septal backing, not a validated full-thickness septal replacement.",
+    "Central fibrous reconstructions were held out after source-registration checks. Membranous septum, trigones and complete fibrous continuity remain unresolved.",
+    "Koch triangle and Todaro course are topographic teaching landmarks, not segmented conduction tissue or a validated procedural target.",
+    "Coronary ostia are repaired intersections of source lumen surfaces; vessel-wall thickness and full sinus histology remain unresolved.",
+    "Aortomitral continuity is identified as an unchanged LV surface region; fibrous tissue thickness and exact trigonal margins are not segmented.",
+    "The great cardiac vein and coronary sinus share source-based inner/outer rim coordinates; GCV source branches are united. Walls, seam sampling and tiny cap-sliver repairs are authored geometry. The MCV also has a shared source-based opening after bounded local root collars. Both inferior LV main trees are also joined through bounded root collars; the RA/CS and detached LV branch connections remain unresolved; no valve of Vieussens is inferred.",
+    "Reference acquisition is heterogeneous: Wilcox public chapter preview, papers and official atlas pages were read; MM-WHS documentation only; AMRG only 17 complete DICOM frames recovered from a partial archive. These are not a registered multi-donor anatomical ground truth.",
+    "Posterior venous surfaces use 24 circular samples, retaining the source courses. MCV joins the source CS after six bounded local radial collars and a shared wall opening. Both inferior LV main trees have shared CS openings. Source group 1 retains one detached branch with its original two open ends; its host connection remains unknown. No common ostium, collateral connection or venous valve is inferred.",
+    "All structures share spatial deformation fields; leaflet opening includes chamber/opening coupling targets. The model is not measured biomechanics or CFD.",
+    "Atlas chamber walls retain source geometry. Open atlas boundaries do not support a calibrated myocardial or cavity-volume claim.",
+    "Great-vessel wall shells have authored display thickness (pulmonary arteries 0.7 mm, pulmonary veins 0.4 mm, venae cavae 0.6 mm); these are geometry-safe display parameters, not measured tissue. Aortic/coronary shared lumen surfaces retain no separate shell offset.",
+    "Pulmonary junctions are Boolean-repaired lumen unions with local smoothing. Pulmonary venous cut ends are adjusted by up to 10 mm and three overlapping source roots receive authored 2.5 mm common collars. Main atlas courses are retained; repaired branch endpoints are not donor morphometry.",
+    "Semilunar opening is constrained by nearby source vessel surfaces. Existing source attachment intersections are retained; the true anatomical hinge crown remains unsegmented.",
+    "Retained precomputed motion is qualitative educational animation. The current product provides no tissue-direction, stress/strain or pressure-volume calculation."
+  ],
+  "structures": 45,
+  "meshes": 67,
+  "triangles": 731000,
+  "morphPrimitives": 346,
+  "bytes": 51968820,
+  "sha256": "e045187ecd1c4329041ea0131cf6a46d3f0af1ba23ff04dc0566d8dcf9fe3efc",
+  "flowPaths": 12,
+  "circulationEdges": [
+    [
+      "heart.aortic_valve",
+      "heart.aorta"
+    ],
+    [
+      "heart.ivc",
+      "heart.ra"
+    ],
+    [
+      "heart.la",
+      "heart.mitral"
+    ],
+    [
+      "heart.lv",
+      "heart.aortic_valve"
+    ],
+    [
+      "heart.mitral",
+      "heart.lv"
+    ],
+    [
+      "heart.pulmonary_trunk",
+      "heart.lpa"
+    ],
+    [
+      "heart.pulmonary_trunk",
+      "heart.rpa"
+    ],
+    [
+      "heart.pulmonary_valve",
+      "heart.pulmonary_trunk"
+    ],
+    [
+      "heart.pv_left",
+      "heart.la"
+    ],
+    [
+      "heart.pv_right",
+      "heart.la"
+    ],
+    [
+      "heart.ra",
+      "heart.tricuspid"
+    ],
+    [
+      "heart.rv",
+      "heart.pulmonary_valve"
+    ],
+    [
+      "heart.svc",
+      "heart.ra"
+    ],
+    [
+      "heart.tricuspid",
+      "heart.rv"
+    ]
+  ]
+}

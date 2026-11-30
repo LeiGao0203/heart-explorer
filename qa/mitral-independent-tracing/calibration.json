@@ -1,0 +1,34 @@
+{
+  "sourceSHA256": "dfec24e4aa3820fc00a5303b80ea25a38784fc2ba3210a99c141a85136380042",
+  "planeGridSourceSHA256": "67d43571d9266e8b056e14f5bd4099e5fffdcaf871786720a9d45b601be12814",
+  "planeJ": 67,
+  "pixelCenterOriginRASmm": [
+    101.75108411598471,
+    88.01711811206557,
+    59.79355578043245
+  ],
+  "columnStepRASmm": [
+    0.18555898985428426,
+    0.13182608936575957,
+    0.19542196254973085
+  ],
+  "rowStepRASmm": [
+    -0.1612470220877036,
+    -0.11043385577012074,
+    0.22760439663502058
+  ],
+  "width": 170,
+  "height": 187,
+  "frames": {
+    "F06": {
+      "index": 6,
+      "seconds": 0.287,
+      "sha256": "152561a1dd831db479ef9fba6377a372e637c2bbfa77bcbfd1d9d14c0c4cab4b"
+    },
+    "F11": {
+      "index": 11,
+      "seconds": 0.526,
+      "sha256": "44ada6df7ffc1ae6f6ca34a57ffe6fab090d1a7217c1dd29145137a4962244fc"
+    }
+  }
+}
