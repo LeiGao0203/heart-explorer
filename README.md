@@ -1,5 +1,9 @@
 # 心脏探索
 
+项目地址：[LeiGao0203/heart-explorer](https://github.com/LeiGao0203/heart-explorer)。
+
+Web 运行时与打包代码采用 [MIT 许可](LICENSE)开源。解剖模型及其衍生数据采用 CC BY-SA 4.0；Blender 插件及建模验证流程采用 GPL-3.0-or-later，第三方组件保留原许可。完整适用范围见[许可说明](LICENSING.md)，模型来源与署名见[ATTRIBUTION](public/ATTRIBUTION.md)。
+
 当前版本为 `1.34-anatomy`，更新于 2026-11-24。项目聚焦心脏解剖图谱、定性的心动周期和血流方向教学。
 
 包含 45 个解剖结构与 67 个网格，支持结构搜索、选择、隐藏、单独查看、标签、剖切、透明、分离和解剖专题；支持心动周期暂停、拖动、心率与播放速度调整，以及瓣膜状态和血流方向示意。
